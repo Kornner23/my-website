@@ -1,0 +1,71 @@
+body {
+    font-family: "Prompt", sans-serif;
+    background: #fff;
+    padding: 20px;
+    color: #333;
+}
+
+.title {
+    color: red;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 600px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    cursor: pointer;
+    transition: .2s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.logo {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+h4 {
+    margin: 10px 0;
+}
+
+.fee-box {
+    background: #f5fdf5;
+    padding: 8px 15px;
+    border-radius: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border: 1px solid #daf6da;
+}
+
+.percent {
+    color: #00c957;
+    font-weight: bold;
+}
+
+.fee {
+    font-size: 14px;
+    color: gray;
+}
